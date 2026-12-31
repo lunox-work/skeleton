@@ -567,6 +567,9 @@ catalogs:
     valibot:
       specifier: 1.5.0
       version: 1.5.0
+    vibegarden:
+      specifier: 0.6.22
+      version: 0.6.22
     vite:
       specifier: 8.4.0
       version: 8.4.0
@@ -1081,6 +1084,9 @@ importers:
       typescript:
         specifier: 'catalog:'
         version: 6.0.3
+      vibegarden:
+        specifier: 'catalog:'
+        version: 0.6.22
       vite:
         specifier: 'catalog:'
         version: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
@@ -6232,6 +6238,11 @@ packages:
   vfile@6.0.3:
     resolution: {integrity: sha512-KzIbH/9tXat2u30jf+smMwFCsno4wHVdNmzFyL+T/L3UGqqk6JKfVqOFOZEpZSHADH1k40ab6NUIXZq422ov3Q==}
 
+  vibegarden@0.6.22:
+    resolution: {integrity: sha512-ZpDTguvQygDWOM96HbwQvDG3aLDOhY1lQBnBZmgpjQjcmIlEg8bptDbHj3svysHxAokptQuLOAn/AGEGA3Pd5w==}
+    engines: {node: '>=20'}
+    hasBin: true
+
   vite@8.4.0:
     resolution: {integrity: sha512-X2nUJg+9cutlz3hzqyO6p+WTwk9H257DjwAEf9EQYUFrQbDItmetadi9gYmb+l7VDy4r3VXLUnmLTwuPmzejDw==}
     engines: {node: ^20.19.0 || >=22.12.0}
@@ -11311,6 +11322,10 @@ snapshots:
     dependencies:
       '@types/unist': 3.0.3
       vfile-message: 4.0.4
+
+  vibegarden@0.6.22:
+    dependencies:
+      typescript: 6.0.3
 
   vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1):
     dependencies:

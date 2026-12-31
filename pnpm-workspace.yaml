@@ -26,6 +26,7 @@ minimumReleaseAgeExclude:
     - "@zag-js/*"
     - astro@7.4.8
     - "@astrojs/*"
+    - vibegarden@0.6.22
 allowBuilds:
     "@parcel/watcher": true
     "@tailwindcss/oxide": true
@@ -43,6 +44,8 @@ permissions:
         skills: true
     tsdown:
         skills: true
+    vibegarden:
+        skills: false
 skills:
     dirs:
         - .agents/skills
@@ -175,6 +178,7 @@ catalog:
     unist-util-visit: 5.2.0
     unplugin-icons: 24.0.0
     valibot: 1.5.0
+    vibegarden: 0.6.22
     vite: 8.4.0
     vitest: 5.1.2
     vitest-browser-react: 2.3.0
