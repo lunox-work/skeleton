@@ -26,6 +26,7 @@
 		"svelte-check": "catalog:",
 		"tailwindcss": "catalog:",
 		"typescript": "catalog:",
+		"vibegarden": "catalog:",
 		"vite": "catalog:"
 	}
 }
